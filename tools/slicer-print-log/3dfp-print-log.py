@@ -50,7 +50,7 @@ import sys
 import webbrowser
 from urllib.parse import quote
 
-VERSION = "1.1.1"
+VERSION = "1.2.0"
 
 DEFAULT_BASE_URL = "https://3dfilamentprofiles.com"
 
@@ -69,6 +69,7 @@ LINE_PREFIXES = (
     "; filament_vendor =",
     "; filament_colour =",
     "; filament_settings_id =",
+    "; filament_is_support =",
     "; printer_model =",
     "; printer_settings_id =",
     "; estimated printing time",
@@ -89,6 +90,7 @@ ENV_CONFIG_KEYS = (
     "filament_vendor",
     "filament_colour",
     "filament_settings_id",
+    "filament_is_support",
     "printer_model",
     "printer_settings_id",
 )

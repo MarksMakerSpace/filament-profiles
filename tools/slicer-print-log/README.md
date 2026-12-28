@@ -72,7 +72,7 @@ Options go after the script path on the same line, for example `"python3" "3dfp-
 
 ## What gets sent
 
-Only a handful of comment lines the slicer already writes into the G-code header, plus the same values it exposes as `SLIC3R_*` environment variables: filament type, brand, colour and profile name, printer model, slicer version, grams and length used, and print time. In Bambu Studio it also reads the project (3MF) file name and, when available, the plate number from Bambu Studio's own temp folder.
+Only a handful of comment lines the slicer already writes into the G-code header, plus the same values it exposes as `SLIC3R_*` environment variables: filament type, brand, colour, profile name and whether it is a support filament, printer model, slicer version, grams and length used, and print time. In Bambu Studio it also reads the project (3MF) file name and, when available, the plate number from Bambu Studio's own temp folder.
 
 No toolpaths, no model geometry, nothing else from the G-code. The data goes into the URL that opens in your browser; nothing is uploaded until you click Subtract on the site.
 
