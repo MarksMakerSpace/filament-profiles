@@ -345,6 +345,9 @@
     "slic3d",
     "raw3d",
     "pp-print",
-    "novtau"
+    "novtau",
+    "subink",
+    "timeplast",
+    "masterprint"
   ]
 }
